@@ -215,4 +215,4 @@ MIT
 
 ---
 
-Built by **Damien De La Cerda**.
+Built by **Leon Calliste**.
