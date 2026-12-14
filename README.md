@@ -1,6 +1,5 @@
 # Self-Improving Hybrid RAG
 
-**Author:** Damien De La Cerda
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B)
